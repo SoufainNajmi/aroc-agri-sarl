@@ -1,0 +1,6 @@
+{
+  "name": "AROC AGRI SARL",
+  "description": "Solutions agricoles durables, engrais, semences, systèmes d'irrigation et énergie solaire pour l'agriculture au Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
